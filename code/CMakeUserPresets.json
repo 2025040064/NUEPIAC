@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "STLink",
+      "inherits": "Debug",
+      "binaryDir": "F:/A_LIU_Astrspire/A_competition/NUEPIACi-build/code/Debug"
+    }
+  ],
+  "buildPresets": [
+    { "name": "STLink", "configurePreset": "STLink" }
+  ]
+}
